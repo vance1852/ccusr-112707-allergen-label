@@ -1,0 +1,49 @@
+{
+  "line": "L-a",
+  "recipes": {
+    "milk_tart": {
+      "ingredients": [
+        "egg",
+        "wheat",
+        "milk"
+      ],
+      "allergens": [
+        "egg",
+        "wheat",
+        "milk"
+      ]
+    },
+    "plain_roll": {
+      "ingredients": [
+        "egg",
+        "wheat"
+      ],
+      "allergens": [
+        "egg",
+        "wheat"
+      ]
+    }
+  },
+  "stations": {
+    "lot_scale": "scale-1",
+    "sanitation": "wash-1",
+    "seal": "pack-1",
+    "printer": "print-1",
+    "scan": "scan-1"
+  },
+  "print_profile": {
+    "keeps_queue_on_reconnect": true,
+    "sequence_scope": "printer_boot"
+  },
+  "wire_fields": {
+    "load": "投料号 配方",
+    "clearance": "凭证号 区域 起秒 止秒",
+    "sealed": "实体包号",
+    "print_ack": "请求号 启动号",
+    "printed": "请求号 启动号 物理出纸号 配方",
+    "scan": "实体包号 启动号 物理出纸号",
+    "handoff": "实体包号 销售点",
+    "correct": "凭证号 有效范围 当前状态",
+    "void": "启动号 物理出纸号"
+  }
+}
