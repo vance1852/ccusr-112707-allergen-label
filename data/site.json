@@ -31,6 +31,10 @@
     "printer": "print-1",
     "scan": "scan-1"
   },
+  "clearance_areas": {
+    "lot_scale": "weighhead",
+    "sanitation": "chute"
+  },
   "print_profile": {
     "keeps_queue_on_reconnect": true,
     "sequence_scope": "printer_boot"
